@@ -185,8 +185,8 @@ Rebuild the sample map or icons with `python scripts/build_demo.py` and `python 
 | Variable | Default | Purpose |
 |---|---|---|
 | `GROQ_API_KEY` | — | Groq key used for node text generation |
-| `GROQ_MODEL` / `GROQ_FALLBACK_MODEL` | `llama-3.3-70b-versatile` / `llama-3.1-8b-instant` | Model for user-triggered AI actions (refine, study). Groq retires models from time to time |
-| `GROQ_LABEL_MODEL` | auto | Fast model for the single map-label call and the node chatbot. Empty = the fastest live model (`llama-3.1-8b-instant`, else a Qwen3 model with reasoning off, else `gpt-oss-20b` with low reasoning effort) |
+| `GROQ_MODEL` / `GROQ_FALLBACK_MODEL` | ` openai/gpt-oss-120b` / ` openai/gpt-oss-20b` | Model for user-triggered AI actions (refine, study). Groq retires models from time to time |
+| `GROQ_LABEL_MODEL` | auto | Fast model for the single map-label call and the node chatbot. Empty = the fastest live model (` openai/gpt-oss-120b`, else a Qwen3 model with reasoning off, else `gpt-oss-20b` with low reasoning effort) |
 | `LABEL_TIMEOUT`, `CHAT_TIMEOUT` | `1.2`, `12.0` | Hard deadlines (seconds) for the rewrite call and a chat answer. No sleeping retries; lines that arrived are kept |
 | `NLLB_ENABLED`, `NLLB_MODEL_PATH` | `1`, `backend/data/models/nllb-200-distilled-600M-ct2-int8` | Translation of non-English transcripts to English (see Quick start) |
 | `HF_TOKEN`, `HF_MODEL` | — / `Qwen/Qwen2.5-7B-Instruct` | Open-source fallback via Hugging Face Inference Providers |
